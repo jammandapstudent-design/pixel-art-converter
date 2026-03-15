@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a; /* Restored dark background */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: #2d2d2d;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #4CAF50;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+input[type="file"] {
+    background: #3d3d3d;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.slider-group {
+    display: flex;
+    gap: 30px; /* Spaces the two sliders apart */
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.slider-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+input[type="text"] {
+    background: #3d3d3d;
+    color: #ffffff;
+    border: 1px solid #4CAF50;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 300px;
+}
+
+input[type="text"]::placeholder {
+    color: #aaaaaa;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+canvas {
+    max-width: 100%;
+    /* This stops massive images from taking over the screen */
+    max-height: 60vh; 
+    border: 2px solid #4CAF50;
+    border-radius: 5px;
+    background-color: #000;
+    image-rendering: pixelated; 
+    cursor: default;
+}
